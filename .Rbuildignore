@@ -19,9 +19,8 @@
 ^inst/swipl/lib/swipl/LICENSE
 ^inst/swipl/lib/swipl/swipl.home
 ^inst/swipl/lib/swipl/test
-^src/swipl-devel/packages/xpce/
+^src/swipl/packages/xpce/
 ^src/swipl-devel/packages/semweb/
-^src/swipl-devel/packages/bdb/
 ^src/swipl-devel/packages/sweep/
 ^src/swipl-devel/packages/cppproxy/
 ^src/swipl-devel/packages/paxos/
@@ -32,7 +31,6 @@
 ^src/swipl-devel/packages/RDF/
 ^src/swipl-devel/packages/ltx2htm/
 ^src/swipl-devel/packages/swipl-win/
-^src/swipl-devel/packages/readline/
 ^src/swipl-devel/packages/windows/
 ^src/swipl-devel/packages/pldoc/
 ^src/swipl-devel/packages/protobufs/

@@ -1,3 +1,93 @@
+# rswipl 10.1.14
+
+see https://swi-prolog.discourse.group/t/ann-swi-prolog-10.1.14/
+
+do not forward CFLAGS to CXXFLAGS
+
+# rswipl 10.1.13
+
+See https://swi-prolog.discourse.group/t/ann-swi-prolog-10-1-13/
+
+# rswipl 10.1.12
+
+See https://swi-prolog.discourse.group/t/ann-swi-prolog-10-1-12/
+
+# rswipl 10.1.11
+
+See https://swi-prolog.discourse.group/t/ann-swi-prolog-10-1-11/
+
+# rswipl 10.1.10
+
+See https://swi-prolog.discourse.group/t/ann-swi-prolog-10-1-10/
+
+#rswipl 10.1.9
+
+See https://swi-prolog.discourse.group/t/ann-swi-prolog-10-1-9/
+
+Fixes an ASAN problem reported by BDR
+ 
+# rswipl 10.1.8
+
+See https://swi-prolog.discourse.group/t/ann-swi-prolog-10-1-8/
+
+Fix a (harmless) race condition in unit tests reported by CRAN 
+
+# rswipl 10.1.7
+
+See https://swi-prolog.discourse.group/t/ann-swi-prolog-10-1-7/
+
+Improved unicode support for swipl pack cpp
+
+# rswipl 10.1.6
+
+See https://swi-prolog.discourse.group/t/ann-swi-prolog-10-1-6/
+
+# rswipl 10.1.5
+
+See https://swi-prolog.discourse.group/t/ann-swi-prolog-10-1-5/
+
+Fixes UBSAN problems reported by BDR
+
+# rswipl 10.1.4
+
+See https://swi-prolog.discourse.group/t/ann-swi-prolog-10-1-4/
+
+# rswipl 10.1.3
+
+See https://swi-prolog.discourse.group/t/ann-swi-prolog-10-1-3/
+
+Added unit tests for chr, sgml
+
+# rswipl 10.1.2
+
+See https://swi-prolog.discourse.group/t/ann-swi-prolog-10-1-2/
+
+Maintainance release, fixes -Wconversion warnings
+
+# rswipl 10.1.1.1
+
+Maintainance release, fixes a few more ASAN and UBSAN issues.
+
+# rswipl 10.1.1
+
+See https://swi-prolog.discourse.group/t/ann-swi-prolog-10-1-1/
+
+Fixes a few more ASAN issues.
+
+# rswipl 10.1.0
+
+See https://swi-prolog.discourse.group/t/ann-swi-prolog-10-1-0/
+
+Fixes a few UBSAN and ASAN issues.
+
+# rswipl 10.0.0
+
+See https://swi-prolog.discourse.group/t/ann-swi-prolog-10-0-0-stable/
+
+# rswipl 9.3.36
+
+See https://swi-prolog.discourse.group/t/ann-swi-prolog-9-3-36/
+
 # rswipl 9.3.35
 
 See https://swi-prolog.discourse.group/t/ann-swi-prolog-9-3-35/
