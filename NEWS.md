@@ -1,3 +1,7 @@
+# rswipl 11.1.1
+
+see https://swi-prolog.discourse.group/t/ann-swi-prolog-11-1-1/
+
 # rswipl 10.1.19
 
 see https://swi-prolog.discourse.group/t/ann-swi-prolog-10-1-19/
