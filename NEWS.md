@@ -1,8 +1,26 @@
+# rswipl 10.1.19
+
+see https://swi-prolog.discourse.group/t/ann-swi-prolog-10-1-19/
+
+# rswipl 10.1.17
+
+see https://swi-prolog.discourse.group/t/ann-swi-prolog-10-1-17/
+
+# rswipl 10.1.16
+
+see https://swi-prolog.discourse.group/t/ann-swi-prolog-10-1-16/
+
+solves an ASAN problem reported by BDR
+
+# rswipl 10.1.15
+
+see https://swi-prolog.discourse.group/t/ann-swi-prolog-10.1.15/
+
+do not forward CFLAGS to CXXFLAGS
+
 # rswipl 10.1.14
 
 see https://swi-prolog.discourse.group/t/ann-swi-prolog-10.1.14/
-
-do not forward CFLAGS to CXXFLAGS
 
 # rswipl 10.1.13
 
