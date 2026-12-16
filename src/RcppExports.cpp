@@ -74,6 +74,15 @@ BEGIN_RCPP
     return rcpp_result_gen;
 END_RCPP
 }
+// toplevel_
+void toplevel_();
+RcppExport SEXP _rswipl_toplevel_() {
+BEGIN_RCPP
+    Rcpp::RNGScope rcpp_rngScope_gen;
+    toplevel_();
+    return R_NilValue;
+END_RCPP
+}
 
 static const R_CallMethodDef CallEntries[] = {
     {"_rswipl_consult_", (DL_FUNC) &_rswipl_consult_, 1},
@@ -82,6 +91,7 @@ static const R_CallMethodDef CallEntries[] = {
     {"_rswipl_submit_", (DL_FUNC) &_rswipl_submit_, 0},
     {"_rswipl_init_", (DL_FUNC) &_rswipl_init_, 2},
     {"_rswipl_done_", (DL_FUNC) &_rswipl_done_, 0},
+    {"_rswipl_toplevel_", (DL_FUNC) &_rswipl_toplevel_, 0},
     {NULL, NULL, 0}
 };
 

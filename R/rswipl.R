@@ -164,7 +164,7 @@ swipl <- function(sigalert=NA)
     warning("rswipl: running swipl failed.")
     return(FALSE)
   }
-  invisible()
+  invisible(.toplevel())
 }
 
 # Call Prolog with a string

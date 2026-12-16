@@ -25,3 +25,7 @@
     .Call('_rswipl_done_', PACKAGE = 'rswipl')
 }
 
+.toplevel <- function() {
+    invisible(.Call('_rswipl_toplevel_', PACKAGE = 'rswipl'))
+}
+

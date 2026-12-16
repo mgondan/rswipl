@@ -1109,3 +1109,10 @@ LogicalVector done_()
   delete [] pl_argv ;
   return true ;
 }
+
+// [[Rcpp::export(.toplevel)]]
+void toplevel_()
+{ int status = PL_toplevel() ? 0 : 1;
+  PL_halt(status);              // runs PL_cleanup() and exits with status
+}
+
