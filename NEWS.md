@@ -1,3 +1,9 @@
+# rswipl 11.1.2
+
+see https://swi-prolog.discourse.group/t/ann-swi-prolog/11-1-2/
+
+run toplevel goal in swipl()
+
 # rswipl 11.1.1
 
 see https://swi-prolog.discourse.group/t/ann-swi-prolog-11-1-1/
