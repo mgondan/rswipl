@@ -19,7 +19,8 @@
 ^inst/swipl/lib/swipl/LICENSE
 ^inst/swipl/lib/swipl/swipl.home
 ^inst/swipl/lib/swipl/test
-^src/swipl/packages/xpce/
+^src/swipl-devel/packages/xpce/
+^src/swipl-devel/packages/graphviz/
 ^src/swipl-devel/packages/semweb/
 ^src/swipl-devel/packages/sweep/
 ^src/swipl-devel/packages/cppproxy/
