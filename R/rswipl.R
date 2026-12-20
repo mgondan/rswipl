@@ -101,7 +101,8 @@
     return(FALSE)
 
   Sys.setenv(SWI_HOME_DIR=options()$rswipl.home)
-  if(commandArgs()[1] == "-e" & commandArgs()[2] == "rswipl::swipl()")
+  l <- length(commandArgs())
+  if(any(commandArgs()[-l] == "-e" & commandArgs()[-1] == "rswipl::swipl()"))
     return(swipl(12))
   
   argv <- "-q" # Suppress welcome message
@@ -153,10 +154,19 @@ swipl <- function(sigalert=NA)
   if(!options()$rswipl.ok)
     return(FALSE)
 
-  argv <- NULL
+  argv <- c("-g", "dynamic(prolog:prolog_tool/4)")
+
+  if(.Platform$OS.type == "windows")
+    R <- file.path(R.home("bin"), "R.exe")
+  if(.Platform$OS.type == "unix")
+    R <- file.path(R.home("bin"), "R")
+ 
+  Rcmd <- sprintf("asserta(prolog:prolog_tool(swipl, '%s', Argv, ['-e', 'rswipl::swipl()', '-s', '--args' | Argv]))", R)
+  argv <- c(argv, "-g", Rcmd)
+
   if(!is.na(sigalert) & .Platform$OS.type == "unix")
     argv <- c(argv, sprintf("--sigalert=%i", sigalert))
-  argv <- c(commandArgs(TRUE), argv)
+  argv <- c(argv, commandArgs(TRUE))
 
   Sys.setenv(SWI_HOME_DIR=options()$rswipl.home)
   if(!.init(commandArgs()[1], argv))
@@ -164,6 +174,7 @@ swipl <- function(sigalert=NA)
     warning("rswipl: running swipl failed.")
     return(FALSE)
   }
+
   invisible(.toplevel())
 }
 
