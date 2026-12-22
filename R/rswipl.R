@@ -107,7 +107,7 @@
 
   argv <- "-q" # Suppress welcome message
   if(.Platform$OS.type == "unix")
-    argv <- c(argv, "--sigalert=0")
+    argv <- c(argv, "--sigalert=urg")
 
   if(!.init(commandArgs()[1], argv))
   {
@@ -153,7 +153,7 @@ swipl <- function()
 
   argv <- "-q"
   if(.Platform$OS.type == "unix")
-    argv <- c(argv, "--sigalert=0")
+    argv <- c(argv, "--sigalert=urg")
 
   argv <- c(argv, "-g", "dynamic(prolog:prolog_tool/4)")
 
