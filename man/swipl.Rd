@@ -4,10 +4,7 @@
 \alias{swipl}
 \title{Invoke SWI-Prolog}
 \usage{
-swipl(sigalert = NA)
-}
-\arguments{
-\item{sigalert}{Use a different alert signal than SIGUSR2 (ignored on Windows)}
+swipl()
 }
 \value{
 nothing useful
