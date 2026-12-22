@@ -1,3 +1,9 @@
+# rswipl 11.1.3
+
+see https://swi-prolog.discourse.group/t/ann-swi-prolog/11-1-3/
+
+use SIGURG when available
+
 # rswipl 11.1.2
 
 see https://swi-prolog.discourse.group/t/ann-swi-prolog/11-1-2/
