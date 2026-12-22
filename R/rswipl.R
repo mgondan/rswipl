@@ -103,8 +103,8 @@
   Sys.setenv(SWI_HOME_DIR=options()$rswipl.home)
   l <- length(commandArgs())
   if(any(commandArgs()[-l] == "-e" & commandArgs()[-1] == "rswipl::swipl()"))
-    return(swipl(12))
-  
+    return(swipl())
+
   argv <- "-q" # Suppress welcome message
   if(.Platform$OS.type == "unix")
     argv <- c(argv, "--sigalert=0")
@@ -144,17 +144,18 @@
 #' This function is internally used to emulate swipl -g goal using
 #' the R program: R -e "rswipl::swipl()" -q --no-echo --args -g goal
 #'
-#' @param sigalert
-#' Use a different alert signal than SIGUSR2 (ignored on Windows)
-#'
 #' @return
 #' nothing useful
-swipl <- function(sigalert=NA)
+swipl <- function()
 {
   if(!options()$rswipl.ok)
     return(FALSE)
 
-  argv <- c("-g", "dynamic(prolog:prolog_tool/4)")
+  argv <- "-q"
+  if(.Platform$OS.type == "unix")
+    argv <- c(argv, "--sigalert=0")
+
+  argv <- c(argv, "-g", "dynamic(prolog:prolog_tool/4)")
 
   if(.Platform$OS.type == "windows")
     R <- file.path(R.home("bin"), "R.exe")
@@ -163,9 +164,6 @@ swipl <- function(sigalert=NA)
  
   Rcmd <- sprintf("asserta(prolog:prolog_tool(swipl, '%s', Argv, ['-e', 'rswipl::swipl()', '-s', '--args' | Argv]))", R)
   argv <- c(argv, "-g", Rcmd)
-
-  if(!is.na(sigalert) & .Platform$OS.type == "unix")
-    argv <- c(argv, sprintf("--sigalert=%i", sigalert))
   argv <- c(argv, commandArgs(TRUE))
 
   Sys.setenv(SWI_HOME_DIR=options()$rswipl.home)
